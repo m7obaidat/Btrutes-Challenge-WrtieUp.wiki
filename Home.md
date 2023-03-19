@@ -56,6 +56,7 @@ So after get the quastions answers we got this :
 **Valid Creds = 0 **
 
 =======================
+
 **Flag in GMT time : **
 
 **JISCTF{10.0.2.15_10.0.2.4_17-03-2023_22:23:00_22:24:15_1851_0}**
