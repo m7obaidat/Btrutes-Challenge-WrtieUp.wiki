@@ -41,6 +41,7 @@ So finally last question I got help from (https://apackets.com/upload) A-Packets
 ![07](https://user-images.githubusercontent.com/126258660/226166103-24be6e58-703a-48b8-8ded-075990501958.png)
 
 So after get the quastions answers we got this : 
+
 **Attacker = 10.0.2.15**
 
 **Victtam = 10.0.2.4**
@@ -53,11 +54,11 @@ So after get the quastions answers we got this :
 
 **brute = 1851**
 
-**Valid Creds = 0 **
+**Valid Creds = 0** 
 
 =======================
 
-**Flag in GMT time : **
+**Flag in GMT time :**
 
 **JISCTF{10.0.2.15_10.0.2.4_17-03-2023_22:23:00_22:24:15_1851_0}**
 
